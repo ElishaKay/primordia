@@ -85,6 +85,10 @@ client = wrap_openai(OpenAI(), shadow=True)
 # Every call now emits MSR automatically
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/oerc-s-primordia).
+
 ## Economics
 
 | Operation | Fee |
